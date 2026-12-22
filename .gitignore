@@ -1,0 +1,13 @@
+# local toolchain bootstrap cache (Inno Setup compiler download/installation)
+.tools/
+
+# build outputs
+dist/
+test-output/
+*.exe
+!tools/bin/xdelta3_x86_64_win.exe
+
+# per-run work folders
+**/.payload-work/
+**/__pycache__/
+*.pyc

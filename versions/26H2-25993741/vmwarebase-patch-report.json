@@ -1,0 +1,715 @@
+{
+  "tool": "vmwarebase_patch.py",
+  "source": "F:\\Patch\\VMware-Patch-Chinese\\versions\\26H2-25993741\\.payload-work\\vmwarebase.dll",
+  "source_size": 7946672,
+  "source_sha256": "a509567ce8f15324079b13fc30cf55b8897e5ad450f49a32c5a1f1ecc5ea84a5",
+  "locale": {
+    "function_file_offset": 1324808,
+    "function_rva": 1327880,
+    "cmp_imm_file_offset": 1324820,
+    "cmp_imm_rva": 1327892,
+    "old_primary_lang": 17,
+    "new_primary_lang": 4,
+    "lea_disp_file_offset": 1324826,
+    "lea_disp_rva": 1327898,
+    "lea_next_rva": 1327902,
+    "old_locale": "ja",
+    "old_locale_rva": 5066716,
+    "new_locale": "zh_CN",
+    "new_locale_rva": 5068004,
+    "old_disp": 3738814,
+    "new_disp": 3740102
+  },
+  "darwin_tables": [
+    {
+      "start_file_offset": 5392016,
+      "start_rva": 5396112,
+      "stride": 72,
+      "named_darwin_records": 20,
+      "sentinel_included": true,
+      "entries": [
+        {
+          "file_offset": 5392016,
+          "rva": 5396112,
+          "flag_dword": "0x39101f3e",
+          "name": "darwin25-64"
+        },
+        {
+          "file_offset": 5392088,
+          "rva": 5396184,
+          "flag_dword": "0x39101f3e",
+          "name": "darwin24-64"
+        },
+        {
+          "file_offset": 5392160,
+          "rva": 5396256,
+          "flag_dword": "0x39101f3e",
+          "name": "darwin23-64"
+        },
+        {
+          "file_offset": 5392232,
+          "rva": 5396328,
+          "flag_dword": "0x39101f3e",
+          "name": "darwin22-64"
+        },
+        {
+          "file_offset": 5392304,
+          "rva": 5396400,
+          "flag_dword": "0x39101f3e",
+          "name": "darwin21-64"
+        },
+        {
+          "file_offset": 5392376,
+          "rva": 5396472,
+          "flag_dword": "0x39101f3e",
+          "name": "darwin20-64"
+        },
+        {
+          "file_offset": 5392448,
+          "rva": 5396544,
+          "flag_dword": "0x39101f3e",
+          "name": "darwin19-64"
+        },
+        {
+          "file_offset": 5392520,
+          "rva": 5396616,
+          "flag_dword": "0x39101f3e",
+          "name": "darwin18-64"
+        },
+        {
+          "file_offset": 5392592,
+          "rva": 5396688,
+          "flag_dword": "0x39101f3e",
+          "name": "darwin17-64"
+        },
+        {
+          "file_offset": 5392664,
+          "rva": 5396760,
+          "flag_dword": "0x39101f3e",
+          "name": "darwin16-64"
+        },
+        {
+          "file_offset": 5392736,
+          "rva": 5396832,
+          "flag_dword": "0x19101f3e",
+          "name": "darwin15-64"
+        },
+        {
+          "file_offset": 5392808,
+          "rva": 5396904,
+          "flag_dword": "0x19101f3e",
+          "name": "darwin14-64"
+        },
+        {
+          "file_offset": 5392880,
+          "rva": 5396976,
+          "flag_dword": "0x19101f3e",
+          "name": "darwin13-64"
+        },
+        {
+          "file_offset": 5392952,
+          "rva": 5397048,
+          "flag_dword": "0x19101f3e",
+          "name": "darwin12-64"
+        },
+        {
+          "file_offset": 5393024,
+          "rva": 5397120,
+          "flag_dword": "0x19101f3e",
+          "name": "darwin11-64"
+        },
+        {
+          "file_offset": 5393096,
+          "rva": 5397192,
+          "flag_dword": "0x18101f3e",
+          "name": "darwin11"
+        },
+        {
+          "file_offset": 5393168,
+          "rva": 5397264,
+          "flag_dword": "0x18101b3e",
+          "name": "darwin10-64"
+        },
+        {
+          "file_offset": 5393240,
+          "rva": 5397336,
+          "flag_dword": "0x18101d3e",
+          "name": "darwin10"
+        },
+        {
+          "file_offset": 5393312,
+          "rva": 5397408,
+          "flag_dword": "0x1810193e",
+          "name": "darwin-64"
+        },
+        {
+          "file_offset": 5393384,
+          "rva": 5397480,
+          "flag_dword": "0x18101d3e",
+          "name": "darwin"
+        },
+        {
+          "file_offset": 5393456,
+          "rva": 5397552,
+          "flag_dword": "0x1810193e",
+          "name": null
+        }
+      ],
+      "flag_values": [
+        "0x1810193e",
+        "0x18101b3e",
+        "0x18101d3e",
+        "0x18101f3e",
+        "0x19101f3e",
+        "0x39101f3e"
+      ]
+    },
+    {
+      "start_file_offset": 6521840,
+      "start_rva": 6525936,
+      "stride": 72,
+      "named_darwin_records": 20,
+      "sentinel_included": true,
+      "entries": [
+        {
+          "file_offset": 6521840,
+          "rva": 6525936,
+          "flag_dword": "0x39101f3e",
+          "name": "darwin25-64"
+        },
+        {
+          "file_offset": 6521912,
+          "rva": 6526008,
+          "flag_dword": "0x39101f3e",
+          "name": "darwin24-64"
+        },
+        {
+          "file_offset": 6521984,
+          "rva": 6526080,
+          "flag_dword": "0x39101f3e",
+          "name": "darwin23-64"
+        },
+        {
+          "file_offset": 6522056,
+          "rva": 6526152,
+          "flag_dword": "0x39101f3e",
+          "name": "darwin22-64"
+        },
+        {
+          "file_offset": 6522128,
+          "rva": 6526224,
+          "flag_dword": "0x39101f3e",
+          "name": "darwin21-64"
+        },
+        {
+          "file_offset": 6522200,
+          "rva": 6526296,
+          "flag_dword": "0x39101f3e",
+          "name": "darwin20-64"
+        },
+        {
+          "file_offset": 6522272,
+          "rva": 6526368,
+          "flag_dword": "0x39101f3e",
+          "name": "darwin19-64"
+        },
+        {
+          "file_offset": 6522344,
+          "rva": 6526440,
+          "flag_dword": "0x39101f3e",
+          "name": "darwin18-64"
+        },
+        {
+          "file_offset": 6522416,
+          "rva": 6526512,
+          "flag_dword": "0x39101f3e",
+          "name": "darwin17-64"
+        },
+        {
+          "file_offset": 6522488,
+          "rva": 6526584,
+          "flag_dword": "0x39101f3e",
+          "name": "darwin16-64"
+        },
+        {
+          "file_offset": 6522560,
+          "rva": 6526656,
+          "flag_dword": "0x19101f3e",
+          "name": "darwin15-64"
+        },
+        {
+          "file_offset": 6522632,
+          "rva": 6526728,
+          "flag_dword": "0x19101f3e",
+          "name": "darwin14-64"
+        },
+        {
+          "file_offset": 6522704,
+          "rva": 6526800,
+          "flag_dword": "0x19101f3e",
+          "name": "darwin13-64"
+        },
+        {
+          "file_offset": 6522776,
+          "rva": 6526872,
+          "flag_dword": "0x19101f3e",
+          "name": "darwin12-64"
+        },
+        {
+          "file_offset": 6522848,
+          "rva": 6526944,
+          "flag_dword": "0x19101f3e",
+          "name": "darwin11-64"
+        },
+        {
+          "file_offset": 6522920,
+          "rva": 6527016,
+          "flag_dword": "0x18101f3e",
+          "name": "darwin11"
+        },
+        {
+          "file_offset": 6522992,
+          "rva": 6527088,
+          "flag_dword": "0x18101b3e",
+          "name": "darwin10-64"
+        },
+        {
+          "file_offset": 6523064,
+          "rva": 6527160,
+          "flag_dword": "0x18101d3e",
+          "name": "darwin10"
+        },
+        {
+          "file_offset": 6523136,
+          "rva": 6527232,
+          "flag_dword": "0x1810193e",
+          "name": "darwin-64"
+        },
+        {
+          "file_offset": 6523208,
+          "rva": 6527304,
+          "flag_dword": "0x18101d3e",
+          "name": "darwin"
+        },
+        {
+          "file_offset": 6523280,
+          "rva": 6527376,
+          "flag_dword": "0x1810193e",
+          "name": null
+        }
+      ],
+      "flag_values": [
+        "0x1810193e",
+        "0x18101b3e",
+        "0x18101d3e",
+        "0x18101f3e",
+        "0x19101f3e",
+        "0x39101f3e"
+      ]
+    }
+  ],
+  "edits": [
+    {
+      "kind": "locale-cmp-immediate",
+      "file_offset": 1324820,
+      "rva": 1327892,
+      "old": "0x11",
+      "new": "0x04"
+    },
+    {
+      "kind": "locale-lea-displacement-byte",
+      "file_offset": 1324826,
+      "rva": 1327898,
+      "old": "0xbe",
+      "new": "0xc6"
+    },
+    {
+      "kind": "locale-lea-displacement-byte",
+      "file_offset": 1324827,
+      "rva": 1327899,
+      "old": "0x0c",
+      "new": "0x11"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 1,
+      "name": "darwin25-64",
+      "file_offset": 5392016,
+      "rva": 5396112,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 1,
+      "name": "darwin24-64",
+      "file_offset": 5392088,
+      "rva": 5396184,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 1,
+      "name": "darwin23-64",
+      "file_offset": 5392160,
+      "rva": 5396256,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 1,
+      "name": "darwin22-64",
+      "file_offset": 5392232,
+      "rva": 5396328,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 1,
+      "name": "darwin21-64",
+      "file_offset": 5392304,
+      "rva": 5396400,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 1,
+      "name": "darwin20-64",
+      "file_offset": 5392376,
+      "rva": 5396472,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 1,
+      "name": "darwin19-64",
+      "file_offset": 5392448,
+      "rva": 5396544,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 1,
+      "name": "darwin18-64",
+      "file_offset": 5392520,
+      "rva": 5396616,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 1,
+      "name": "darwin17-64",
+      "file_offset": 5392592,
+      "rva": 5396688,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 1,
+      "name": "darwin16-64",
+      "file_offset": 5392664,
+      "rva": 5396760,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 1,
+      "name": "darwin15-64",
+      "file_offset": 5392736,
+      "rva": 5396832,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 1,
+      "name": "darwin14-64",
+      "file_offset": 5392808,
+      "rva": 5396904,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 1,
+      "name": "darwin13-64",
+      "file_offset": 5392880,
+      "rva": 5396976,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 1,
+      "name": "darwin12-64",
+      "file_offset": 5392952,
+      "rva": 5397048,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 1,
+      "name": "darwin11-64",
+      "file_offset": 5393024,
+      "rva": 5397120,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 1,
+      "name": "darwin11",
+      "file_offset": 5393096,
+      "rva": 5397192,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 1,
+      "name": "darwin10-64",
+      "file_offset": 5393168,
+      "rva": 5397264,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 1,
+      "name": "darwin10",
+      "file_offset": 5393240,
+      "rva": 5397336,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 1,
+      "name": "darwin-64",
+      "file_offset": 5393312,
+      "rva": 5397408,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 1,
+      "name": "darwin",
+      "file_offset": 5393384,
+      "rva": 5397480,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 1,
+      "name": null,
+      "file_offset": 5393456,
+      "rva": 5397552,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 2,
+      "name": "darwin25-64",
+      "file_offset": 6521840,
+      "rva": 6525936,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 2,
+      "name": "darwin24-64",
+      "file_offset": 6521912,
+      "rva": 6526008,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 2,
+      "name": "darwin23-64",
+      "file_offset": 6521984,
+      "rva": 6526080,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 2,
+      "name": "darwin22-64",
+      "file_offset": 6522056,
+      "rva": 6526152,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 2,
+      "name": "darwin21-64",
+      "file_offset": 6522128,
+      "rva": 6526224,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 2,
+      "name": "darwin20-64",
+      "file_offset": 6522200,
+      "rva": 6526296,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 2,
+      "name": "darwin19-64",
+      "file_offset": 6522272,
+      "rva": 6526368,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 2,
+      "name": "darwin18-64",
+      "file_offset": 6522344,
+      "rva": 6526440,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 2,
+      "name": "darwin17-64",
+      "file_offset": 6522416,
+      "rva": 6526512,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 2,
+      "name": "darwin16-64",
+      "file_offset": 6522488,
+      "rva": 6526584,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 2,
+      "name": "darwin15-64",
+      "file_offset": 6522560,
+      "rva": 6526656,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 2,
+      "name": "darwin14-64",
+      "file_offset": 6522632,
+      "rva": 6526728,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 2,
+      "name": "darwin13-64",
+      "file_offset": 6522704,
+      "rva": 6526800,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 2,
+      "name": "darwin12-64",
+      "file_offset": 6522776,
+      "rva": 6526872,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 2,
+      "name": "darwin11-64",
+      "file_offset": 6522848,
+      "rva": 6526944,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 2,
+      "name": "darwin11",
+      "file_offset": 6522920,
+      "rva": 6527016,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 2,
+      "name": "darwin10-64",
+      "file_offset": 6522992,
+      "rva": 6527088,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 2,
+      "name": "darwin10",
+      "file_offset": 6523064,
+      "rva": 6527160,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 2,
+      "name": "darwin-64",
+      "file_offset": 6523136,
+      "rva": 6527232,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 2,
+      "name": "darwin",
+      "file_offset": 6523208,
+      "rva": 6527304,
+      "old": "0x3e",
+      "new": "0x3f"
+    },
+    {
+      "kind": "darwin-gos-flag",
+      "table": 2,
+      "name": null,
+      "file_offset": 6523280,
+      "rva": 6527376,
+      "old": "0x3e",
+      "new": "0x3f"
+    }
+  ],
+  "changed_byte_count": 45,
+  "output_sha256": "f1f9a8e3c2f9843e134f69288e9579bd7df54081039280eb8115ee42fd924ef9",
+  "output_size": 7946672
+}

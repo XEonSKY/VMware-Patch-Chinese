@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "product": "VMware Workstation Pro",
+  "release_name": "26H2",
+  "build": "25993741",
+  "file_version": "26.5.0.3975",
+  "registry_product_version": "26.5.0.25993741",
+  "installer_output_name": "Patch_Vmware_26H2-25993741.exe",
+  "adapted_from": {
+    "release_name": "26H1u1",
+    "build": "25688693",
+    "file_version": "26.0.1.2799",
+    "old_patch": "Patch_Vmware_26H1u1-25688693.exe"
+  },
+  "official_installer": {
+    "filename": "VMware-Workstation-Full-26H2-25993741.exe",
+    "sha256": "4ea3df5b039b0532ad1697c9deca5bb654ab1bde667f521f5ba9b86d62cd66fe"
+  },
+  "vmwarebase": {
+    "registry_install_path": "C:\\Program Files\\VMware\\VMware Workstation",
+    "official_sha256": "a509567ce8f15324079b13fc30cf55b8897e5ad450f49a32c5a1f1ecc5ea84a5",
+    "official_size": 7946672,
+    "patched_sha256": "f1f9a8e3c2f9843e134f69288e9579bd7df54081039280eb8115ee42fd924ef9",
+    "patched_size": 7946672,
+    "changed_byte_count": 45,
+    "locale_primary_id_from": 17,
+    "locale_primary_id_to": 4,
+    "locale_string_to": "zh_CN",
+    "darwin_tables": [
+      {
+        "start_rva": "0x525690",
+        "named_darwin_records": 20,
+        "sentinel_included": true,
+        "stride": "0x48"
+      },
+      {
+        "start_rva": "0x6393f0",
+        "named_darwin_records": 20,
+        "sentinel_included": true,
+        "stride": "0x48"
+      }
+    ]
+  },
+  "vcdiff": {
+    "filename": "payload/vmwarebase.dll.vcdiff",
+    "sha256": "40dca9820eae62aee2f14c22e12862ab31816948f328d1e20f17015d690a7cd6",
+    "size": 344,
+    "encoder": "xdelta3 3.1.0, -e -S lzma"
+  },
+  "resources": {
+    "messages/zh_CN/vmware.vmsg": {
+      "sha256": "3ea5e748adfe333a28ea6802da4258eedb23a505433545bfd1e7369aef74fd1d",
+      "size": 602870,
+      "entries": 7131,
+      "official_26h2_keys": 7055,
+      "missing_official_keys": 0,
+      "legacy_extra_keys": 76,
+      "new_in_26h2_added": 35,
+      "translations_file": "translations/26H2-25993741.added-messages.json"
+    },
+    "messages/zh_CN/vmui-zh_CN.dll": {
+      "sha256": "18d5d7544cd1542181f68d9e8c65289590fa7ef869b5362832196b6fc9818019",
+      "size": 159232,
+      "origin": "old 26H1u1 Chinese patch; compatible with 26H2"
+    },
+    "messages/zh_CN/vmappsdk-zh_CN.dll": {
+      "sha256": "71213eb162ad29f20a55f50477505688d6123cc7bd702236cda02480dba31e9f",
+      "size": 13422080,
+      "origin": "old 26H1u1 Chinese patch with version artwork refreshed from official 26H2 satellite DLL",
+      "resource_count": 2917,
+      "png_count": 359,
+      "updated_png_ids": [14160, 14161, 14162, 14163, 14193, 16160, 16161, 16162, 16163, 16193]
+    }
+  },
+  "installer": {
+    "filename": "Patch_Vmware_26H2-25993741.exe",
+    "sha256": "3e28ad6e1bb3d3573bced6b26710a35f824a81b9b2a4b93831b68ea7b87c5bf0",
+    "size": 4582274,
+    "compiler": "Inno Setup 7.1.0 (x64 setup stub)",
+    "signed": false
+  },
+  "backup_after_install": {
+    "official_26h2": "vmwarebase.dll.bak",
+    "legacy_26h1u1_if_present": "vmwarebase.dll.bak.26H1u1"
+  }
+}
